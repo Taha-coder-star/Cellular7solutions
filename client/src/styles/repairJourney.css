@@ -60,7 +60,8 @@
 .rp-device-copy span { color: rgba(255,255,255,.82); font-size: .92rem; line-height: 1.45; }
 .rp-devices a:hover img { transform: scale(1.04); }
 
-.rp-video video { display: block; width: min(100%, 380px); aspect-ratio: 9 / 16; margin: 0 auto; object-fit: cover; border-radius: var(--radius-card); background: #111; }
+.rp-video video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-card); background: #111; }
+@media (max-width: 767px) { .rp-video video { aspect-ratio: 9 / 16; max-height: 80vh; width: auto; max-width: 100%; margin: 0 auto; } }
 
 
 /* Promise split: bench photo + four promises */

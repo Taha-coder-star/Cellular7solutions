@@ -12,6 +12,22 @@ const STEPS = [
   { title: 'The team replies', text: 'We discuss next steps and an estimate in the conversation.' },
 ];
 
+function IntroVideo() {
+  const [mobile, setMobile] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 767px)');
+    const sync = () => setMobile(mq.matches);
+    sync();
+    mq.addEventListener('change', sync);
+    return () => mq.removeEventListener('change', sync);
+  }, []);
+  return (
+    <section className="rp-section rp-video" aria-label="Cellular Solutions repair intro">
+      <video key={mobile} src={`/assets/repair/repair-brand-intro${mobile ? '-mobile' : ''}.mp4`} poster="/assets/repair/repair-workbench-hero-720.webp" autoPlay muted loop playsInline controls preload="metadata" />
+    </section>
+  );
+}
+
 export default function Repair() {
   const [params] = useSearchParams();
   const device = params.get('device');
@@ -66,9 +82,7 @@ export default function Repair() {
         </div>
       </section>
 
-      <section className="rp-section rp-video" aria-label="Cellular Solutions repair intro">
-        <video src="/assets/repair/repair-brand-intro.mp4" poster="/assets/repair/repair-workbench-hero-720.webp" autoPlay muted loop playsInline controls preload="metadata" />
-      </section>
+      <IntroVideo />
 
       <section className="rp-section" id="repair-devices" aria-labelledby="repair-devices-title">
         <div className="rp-section-head">

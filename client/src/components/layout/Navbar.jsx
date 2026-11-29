@@ -312,7 +312,7 @@ export default function Navbar() {
       >
         {/* Logo */}
         <Link to="/" style={{ display: 'inline-flex', alignItems: 'center' }}>
-          <Logo variant="full" tone="light" height={scrolled ? 40 : 48} style={{ transition: 'height 0.25s ease' }} />
+          <Logo variant="full" tone="light" height={scrolled ? 40 : 48} />
         </Link>
 
         {/* Desktop nav links */}
