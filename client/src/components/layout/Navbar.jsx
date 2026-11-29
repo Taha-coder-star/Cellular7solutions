@@ -277,7 +277,7 @@ export default function Navbar() {
       {/* Tagline bar — collapses when scrolled */}
       <div
         style={{
-          background: 'var(--graphite-900)',
+          background: '#DC2626', // sign red, matches logo
           padding: scrolled ? '0 24px' : '11px 24px',
           maxHeight: scrolled ? '0px' : '40px',
           overflow: 'hidden',
@@ -312,7 +312,7 @@ export default function Navbar() {
       >
         {/* Logo */}
         <Link to="/" style={{ display: 'inline-flex', alignItems: 'center' }}>
-          <Logo variant="full" tone="light" height={36} />
+          <Logo variant="full" tone="light" height={scrolled ? 40 : 48} style={{ transition: 'height 0.25s ease' }} />
         </Link>
 
         {/* Desktop nav links */}

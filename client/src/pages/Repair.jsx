@@ -66,6 +66,10 @@ export default function Repair() {
         </div>
       </section>
 
+      <section className="rp-section rp-video" aria-label="Cellular Solutions repair intro">
+        <video src="/assets/repair/repair-brand-intro.mp4" poster="/assets/repair/repair-workbench-hero-720.webp" autoPlay muted loop playsInline controls preload="metadata" />
+      </section>
+
       <section className="rp-section" id="repair-devices" aria-labelledby="repair-devices-title">
         <div className="rp-section-head">
           <h2 id="repair-devices-title">Start with your device.</h2>

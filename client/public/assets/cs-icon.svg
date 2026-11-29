@@ -1,5 +1,9 @@
 <svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0" y="0" width="72" height="72" rx="16" fill="#18181B"></rect>
-  <text x="10" y="50" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#FFFFFF">C</text>
-  <path d="M 48 14 L 38 34 L 45 34 L 34 56 L 54 30 L 46 30 Z" fill="#F97316"></path>
+  <rect width="72" height="72" rx="16" fill="#18181B"></rect>
+  <g transform="translate(21 10) scale(0.78)">
+    <clipPath id="p"><rect width="40" height="64" rx="10"/></clipPath>
+    <g clip-path="url(#p)"><rect width="40" height="64" fill="#EF4444"/><polygon points="40,14 40,64 0,64 0,50" fill="#3B82F6"/></g>
+    <rect x="5" y="9" width="30" height="46" rx="5" fill="#FFFFFF"/>
+    <path d="M 23 15 L 12 35 L 19 35 L 16 50 L 29 28 L 22 28 Z" fill="#EF4444"/>
+  </g>
 </svg>
